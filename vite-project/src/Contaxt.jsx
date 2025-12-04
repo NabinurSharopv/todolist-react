@@ -16,7 +16,7 @@ const todoReducer = (state, action) => {
 
     case "DELETE_TODO":
       return {
-        ...state,
+        ...state,   
         todos: state.todos.filter((todo) => todo.id !== action.payload)
       };
 
